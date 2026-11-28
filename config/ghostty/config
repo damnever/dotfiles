@@ -11,6 +11,12 @@ font-family-bold-italic = "JetBrainsMono NFM Bold Italic"
 # font-family-bold = "Google Sans Code Bold"
 # font-family-italic = "Google Sans Code Italic"
 # font-family-bold-italic = "Google Sans Code Bold Italic"
+# Prefer Chinese forms for Han characters, CJK punctuation, and fullwidth text.
+font-codepoint-map = U+2E80-U+2FDF,U+3000-U+302F,U+3400-U+4DBF,U+4E00-U+9FFF,U+F900-U+FAFF,U+FF01-U+FF60=PingFang SC
+# Use a single-cell arrow for Mole's section headings.
+font-codepoint-map = U+27A4=Menlo
+# The Nerd Font has a monochrome glyph for the lightning emoji.
+font-codepoint-map = U+26A1=Apple Color Emoji
 # Use a non-monospace Nerd Font for large icons.
 font-codepoint-map = U+E000-U+E00A,U+E0A0-U+E0A3,U+E0B0-U+E0C8,U+E0CA,U+E0CC-U+E0D7,U+E200-U+E2A9,U+E300-U+E3E3,U+E5FA-U+E6B7,U+E700-U+E8EF,U+EA60-U+EC1E,U+ED00-U+F2FF,U+EE00-U+EE0B,U+F300-U+F381,U+F400-U+F533,U+F0001-U+F1AF0=JetBrainsMono Nerd Font
 font-feature = -calt
