@@ -40,6 +40,8 @@ cursor-style-blink = false
 cursor-opacity = 0.86
 shell-integration-features = no-cursor
 mouse-hide-while-typing = false
+# Let Ghostty handle mouse selection instead of forwarding it to terminal apps.
+mouse-reporting = false
 
 link-url = true
 
@@ -54,7 +56,7 @@ window-padding-balance = true
 window-padding-color = background
 window-colorspace = display-p3
 
-copy-on-select = false
+copy-on-select = none
 
 macos-auto-secure-input = true
 macos-secure-input-indication = true
